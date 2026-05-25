@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZA — Web & Digital Agency</title>
+<link rel="icon" href="ZA-Web-&-Digital-Agency.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="mainNav">
+  <a class="logo" onclick="showPage('home')">ZA<span>Agency</span></a>
+  <ul>
+    <li><a onclick="showPage('home')">Home</a></li>
+    <li><a onclick="showPage('services')">Services</a></li>
+    <li><a onclick="showPage('about')">About</a></li>
+    <li><a onclick="showPage('pricing')">Pricing</a></li>
+    <li><a onclick="showPage('contact')" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a onclick="showPage('home');toggleMenu()">Home</a>
+  <a onclick="showPage('services');toggleMenu()">Services</a>
+  <a onclick="showPage('about');toggleMenu()">About</a>
+  <a onclick="showPage('pricing');toggleMenu()">Pricing</a>
+  <a onclick="showPage('contact');toggleMenu()">Get a Quote</a>
+</div>
+
+<!-- ============================== HOME ============================== -->
+<div id="page-home" class="page active">
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Trusted Agency — USA · UK · Australia · Canada</div>
+      <h1>We Build <em>Digital</em> Brands That Win Markets</h1>
+      <p class="hero-sub">ZA Digital is a full-service web & digital agency helping businesses across the US, UK, Australia, and Canada grow faster online — through design, development, and data-driven marketing.</p>
+      <div class="btn-group">
+        <button class="btn-primary" onclick="showPage('contact')">Start a Project</button>
+        <button class="btn-outline" onclick="showPage('services')">View Services</button>
+      </div>
+      <div class="tagline-row">
+        <div class="tagline-item"><span>✦</span> 500+ Projects Delivered</div>
+        <div class="tagline-item"><span>✦</span> 4 Countries Served</div>
+        <div class="tagline-item"><span>✦</span> 98% Client Retention</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="metric-row">
+          <div class="metric-item"><div class="num">340%</div><div class="label">Avg. ROI</div></div>
+          <div class="metric-item"><div class="num">2.8×</div><div class="label">Traffic Growth</div></div>
+          <div class="metric-item"><div class="num">12d</div><div class="label">Avg. Launch</div></div>
+        </div>
+        <div class="flag-row">
+          <div class="flag-tag">🇺🇸 USA</div>
+          <div class="flag-tag">🇬🇧 UK</div>
+          <div class="flag-tag">🇦🇺 Australia</div>
+          <div class="flag-tag">🇨🇦 Canada</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div style="font-weight:600;font-size:0.85rem;margin-bottom:0.8rem;color:var(--muted)">This Month's Client Wins</div>
+        <div class="progress-bars">
+          <div class="bar-item">
+            <div class="bar-label"><span class="name">Organic Traffic</span><span class="pct">+214%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span class="name">Conversion Rate</span><span class="pct">+68%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:60%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span class="name">Revenue Growth</span><span class="pct">+340%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:95%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <div class="clients-strip">
+    <p class="clients-label">Trusted by businesses across 4 countries</p>
+    <div class="clients-scroll">
+      <div class="client-name">TechFlow</div>
+      <div class="client-name">Meridian</div>
+      <div class="client-name">Vantage</div>
+      <div class="client-name">Brightline</div>
+      <div class="client-name">CoreCraft</div>
+      <div class="client-name">Luminos</div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-strip">
+    <div class="stat-item"><span class="big">500+</span><p>Projects Delivered</p></div>
+    <div class="stat-item"><span class="big">98%</span><p>Client Satisfaction</p></div>
+    <div class="stat-item"><span class="big">4</span><p>Tier-1 Countries</p></div>
+    <div class="stat-item"><span class="big">8yr</span><p>Industry Experience</p></div>
+  </div>
+
+  <!-- SERVICES OVERVIEW -->
+  <section>
+    <div class="section-label">What We Do</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:1rem">
+      <div>
+        <h2 class="section-title">Full-Stack Digital<br>Services</h2>
+      </div>
+      <div>
+        <p class="section-sub">From strategy to launch and beyond — we cover every aspect of your digital presence so you can focus on running your business.</p>
+        <button class="btn-outline" style="margin-top:1.2rem" onclick="showPage('services')">All Services →</button>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" onclick="showService('web-design')">
+        <div class="service-icon">🎨</div>
+        <h3>Web Design & Development</h3>
+        <p>Custom, high-converting websites and web apps built for speed, SEO, and growth.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+      <div class="service-card" onclick="showService('seo')">
+        <div class="service-icon">🔍</div>
+        <h3>SEO & Content Marketing</h3>
+        <p>Rank higher on Google in the US, UK, Australian and Canadian markets. Driven by data.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+      <div class="service-card" onclick="showService('ppc')">
+        <div class="service-icon">📈</div>
+        <h3>Paid Advertising (PPC)</h3>
+        <p>Google Ads, Meta, LinkedIn campaigns optimized to deliver measurable ROI.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+      <div class="service-card" onclick="showService('ecommerce')">
+        <div class="service-icon">🛒</div>
+        <h3>eCommerce Solutions</h3>
+        <p>Shopify, WooCommerce and custom stores built to convert and scale across borders.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+      <div class="service-card" onclick="showService('branding')">
+        <div class="service-icon">✨</div>
+        <h3>Branding & Identity</h3>
+        <p>Logo, brand guidelines, messaging — everything you need to stand out in Tier-1 markets.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+      <div class="service-card" onclick="showService('social')">
+        <div class="service-icon">📱</div>
+        <h3>Social Media & Email</h3>
+        <p>Strategic social content and email campaigns that turn followers into paying customers.</p>
+        <div class="service-link">Explore service →</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section">
+    <div class="section-label">How We Work</div>
+    <h2 class="section-title">A Process That<br>Delivers Results</h2>
+    <p class="section-sub">Predictable, transparent, and built for ambitious growth.</p>
+    <div class="process-grid">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-title">Discovery & Strategy</div>
+        <div class="step-desc">We dig deep into your business, audience, and competitors to craft a custom strategy.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-title">Design & Build</div>
+        <div class="step-desc">Our team creates stunning, performance-first assets built to your brand and goals.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-title">Launch & Optimise</div>
+        <div class="step-desc">We deploy, monitor, and continuously improve based on real-world data.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-title">Grow & Scale</div>
+        <div class="step-desc">As your business grows, we scale campaigns and presence to match your ambition.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETS -->
+  <section>
+    <div class="section-label">Our Markets</div>
+    <h2 class="section-title">Built for Tier-1 Markets</h2>
+    <p class="section-sub">Deep expertise in the regulatory, cultural, and competitive landscapes of English-speaking markets.</p>
+    <div class="markets-grid">
+      <div class="market-card">
+        <div class="market-flag">🇺🇸</div>
+        <div class="market-name">United States</div>
+        <div class="market-desc">SEO, PPC & web design for the world's most competitive digital market.</div>
+      </div>
+      <div class="market-card">
+        <div class="market-flag">🇬🇧</div>
+        <div class="market-name">United Kingdom</div>
+        <div class="market-desc">Localised strategies for UK brands growing online in a post-Brexit market.</div>
+      </div>
+      <div class="market-card">
+        <div class="market-flag">🇦🇺</div>
+        <div class="market-name">Australia</div>
+        <div class="market-desc">Digital growth for Australian businesses targeting local and global audiences.</div>
+      </div>
+      <div class="market-card">
+        <div class="market-flag">🇨🇦</div>
+        <div class="market-name">Canada</div>
+        <div class="market-desc">Bilingual-ready digital solutions for Canada's diverse and growing market.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section style="background:var(--cream)">
+    <div class="section-label">Client Stories</div>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"ZA rebuilt our entire website and SEO strategy. Within 6 months our organic traffic tripled and we're now ranking page 1 for all our target keywords in the US."</p>
+        <div class="testi-author">
+          <div class="author-av" style="background:#e0e7ff;color:#3730a3">JM</div>
+          <div>
+            <div class="author-name">James Mitchell</div>
+            <div class="author-role">CEO — TechFlow Inc, New York 🇺🇸</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Their Google Ads management is exceptional. Our cost-per-lead dropped 52% and revenue from paid channels went up 340% in our first quarter with them."</p>
+        <div class="testi-author">
+          <div class="author-av" style="background:#fce7f3;color:#9d174d">SP</div>
+          <div>
+            <div class="author-name">Sophie Patel</div>
+            <div class="author-role">Marketing Director — Meridian, London 🇬🇧</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"We launched our Shopify store with ZA and hit $200K in our first 90 days. Their ecommerce expertise is genuinely world-class."</p>
+        <div class="testi-author">
+          <div class="author-av" style="background:#d1fae5;color:#065f46">LC</div>
+          <div>
+            <div class="author-name">Liam Chen</div>
+            <div class="author-role">Founder — Vantage Commerce, Sydney 🇦🇺</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="section-label" style="color:rgba(255,255,255,0.5)">Ready to Grow?</div>
+    <h2 class="section-title">Let's Build Something<br>Remarkable Together</h2>
+    <p class="section-sub">Tell us about your project. We'll respond within 24 hours with a custom strategy for your market.</p>
+    <button class="btn-white" onclick="showPage('contact')">Get Your Free Consultation</button>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================== SERVICES ============================== -->
+<div id="page-services" class="page">
+  <section class="service-hero">
+    <div class="section-label">Our Services</div>
+    <h1>Digital Services Built<br>for Tier-1 Markets</h1>
+    <p>Everything your business needs to grow online — from first impression to repeat customer — all under one roof.</p>
+  </section>
+
+  <section>
+    <div class="section-label">All Services</div>
+    <h2 class="section-title">What We Offer</h2>
+    <div class="services-grid" style="margin-top:2rem">
+      <div class="service-card" onclick="showService('web-design')">
+        <div class="service-icon">🎨</div>
+        <h3>Web Design & Development</h3>
+        <p>Custom websites, landing pages, and web applications built for performance and conversion.</p>
+        <div class="service-link">View details →</div>
+      </div>
+      <div class="service-card" onclick="showService('seo')">
+        <div class="service-icon">🔍</div>
+        <h3>SEO & Content Marketing</h3>
+        <p>Proven SEO strategies localised for US, UK, Australian and Canadian search intent.</p>
+        <div class="service-link">View details →</div>
+      </div>
+      <div class="service-card" onclick="showService('ppc')">
+        <div class="service-icon">📈</div>
+        <h3>Paid Advertising (PPC)</h3>
+        <p>Google, Meta, LinkedIn and programmatic ad campaigns that deliver real ROI.</p>
+        <div class="service-link">View details →</div>
+      </div>
+      <div class="service-card" onclick="showService('ecommerce')">
+        <div class="service-icon">🛒</div>
+        <h3>eCommerce Solutions</h3>
+        <p>Shopify, WooCommerce, and custom platforms built to convert visitors into buyers.</p>
+        <div class="service-link">View details →</div>
+      </div>
+      <div class="service-card" onclick="showService('branding')">
+        <div class="service-icon">✨</div>
+        <h3>Branding & Identity</h3>
+        <p>Logo design, brand voice, visual identity systems that resonate in Tier-1 markets.</p>
+        <div class="service-link">View details →</div>
+      </div>
+      <div class="service-card" onclick="showService('social')">
+        <div class="service-icon">📱</div>
+        <h3>Social & Email Marketing</h3>
+        <p>Engage your audience and drive revenue through content and email automation.</p>
+        <div class="service-link">View details →</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2 class="section-title">Not Sure What You Need?</h2>
+    <p class="section-sub">Book a free 30-minute strategy call and we'll map out exactly what will drive growth for your business.</p>
+    <button class="btn-white" onclick="showPage('contact')">Book Free Strategy Call</button>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================== SERVICE DETAIL ============================== -->
+<div id="page-service-detail" class="page">
+  <section class="service-hero" id="serviceDetailHero">
+    <button class="back-btn" onclick="showPage('services')">← Back to Services</button>
+    <div class="section-label" id="svcLabel"></div>
+    <h1 id="svcTitle"></h1>
+    <p id="svcDesc"></p>
+  </section>
+
+  <section>
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:start">
+      <div>
+        <div class="section-label">What's Included</div>
+        <h2 class="section-title" id="svcFeatTitle"></h2>
+        <div class="features-grid" id="svcFeatures"></div>
+      </div>
+      <div>
+        <div class="section-label">Why It Works</div>
+        <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:900;margin-bottom:1rem" id="svcWhyTitle"></h3>
+        <div id="svcWhyContent"></div>
+        <div style="margin-top:2rem;padding:1.5rem;background:var(--dark-section);border-radius:16px;color:white" id="svcResultBox"></div>
+        <button class="btn-primary" style="margin-top:1.5rem" onclick="showPage('contact')">Start This Service →</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cream);padding:4rem 5vw">
+    <div class="section-label">Markets We Serve</div>
+    <h2 class="section-title">Expertise Across 4 Markets</h2>
+    <div class="markets-grid" style="margin-top:2rem">
+      <div class="market-card"><div class="market-flag">🇺🇸</div><div class="market-name">USA</div><div class="market-desc">Highly competitive — we know what it takes to rank and convert.</div></div>
+      <div class="market-card"><div class="market-flag">🇬🇧</div><div class="market-name">UK</div><div class="market-desc">Localised strategies for British audiences and buying behaviour.</div></div>
+      <div class="market-card"><div class="market-flag">🇦🇺</div><div class="market-name">Australia</div><div class="market-desc">Targeting Australia's fast-growing digital economy.</div></div>
+      <div class="market-card"><div class="market-flag">🇨🇦</div><div class="market-name">Canada</div><div class="market-desc">Bilingual and multicultural marketing expertise.</div></div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2 class="section-title">Ready to Get Started?</h2>
+    <p class="section-sub">Let's talk about your goals and build a plan to get you there.</p>
+    <button class="btn-white" onclick="showPage('contact')">Request a Free Quote</button>
+  </section>
+
+ <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================== ABOUT ============================== -->
+<div id="page-about" class="page">
+  <section style="padding:120px 5vw 60px">
+    <div class="section-label">About ZA</div>
+    <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,4rem);font-weight:900;line-height:1.1;max-width:700px;margin-bottom:1.5rem">We're a Team of Digital<br><em style="color:var(--accent2)">Growth Obsessives</em></h1>
+    <p style="color:var(--muted);max-width:600px;font-size:1.1rem;line-height:1.7">Founded in 2017, ZA Digital has grown from a small design studio into a full-service digital agency serving businesses across four of the world's most competitive English-speaking markets.</p>
+  </section>
+
+  <section style="padding:3rem 5vw 6rem">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-main-card">
+          <div class="big-num">8+</div>
+          <p>Years of digital excellence across the US, UK, Australia & Canada.</p>
+          <div style="margin-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div><div style="font-family:var(--font-display);font-size:2rem;font-weight:900;color:var(--accent)">42</div><div style="color:rgba(255,255,255,0.45);font-size:0.82rem;margin-top:2px">Team Members</div></div>
+            <div><div style="font-family:var(--font-display);font-size:2rem;font-weight:900;color:var(--accent)">4</div><div style="color:rgba(255,255,255,0.45);font-size:0.82rem;margin-top:2px">Time Zones</div></div>
+          </div>
+        </div>
+        <div class="about-badge"><span>500+</span>Projects Delivered</div>
+      </div>
+      <div>
+        <div class="section-label">Our Values</div>
+        <h2 class="section-title">Built on Principles<br>That Deliver</h2>
+        <div class="values-list">
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Results Over Vanity Metrics</h4>
+              <p>We focus on revenue, leads and growth — not just impressions and traffic that don't convert.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Market-Specific Expertise</h4>
+              <p>Each market has unique SEO, advertising, and consumer behaviour patterns. We know them all.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Radical Transparency</h4>
+              <p>Clear reporting, honest timelines, and no fluff. You always know exactly what's happening and why.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Long-Term Partnerships</h4>
+              <p>98% of our clients stay for 2+ years because we treat their business like our own.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="stat-item"><span class="big">500+</span><p>Projects Delivered</p></div>
+    <div class="stat-item"><span class="big">98%</span><p>Retention Rate</p></div>
+    <div class="stat-item"><span class="big">42</span><p>Team Members</p></div>
+    <div class="stat-item"><span class="big">$80M+</span><p>Revenue Generated</p></div>
+  </div>
+
+  <section style="padding:6rem 5vw">
+    <div class="section-label">Our Team</div>
+    <h2 class="section-title">People Behind the Results</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem">
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--dark-section);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--accent);margin:0 auto 1rem">AR</div>
+        <div style="font-weight:700">Alex Reid</div>
+        <div style="color:var(--muted);font-size:0.82rem">Founder & CEO</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--dark-section);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--accent);margin:0 auto 1rem">PK</div>
+        <div style="font-weight:700">Priya Kapoor</div>
+        <div style="color:var(--muted);font-size:0.82rem">Head of SEO</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--dark-section);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--accent);margin:0 auto 1rem">TW</div>
+        <div style="font-weight:700">Tom Walsh</div>
+        <div style="color:var(--muted);font-size:0.82rem">Lead Developer</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:80px;height:80px;background:var(--dark-section);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.5rem;font-weight:900;color:var(--accent);margin:0 auto 1rem">SN</div>
+        <div style="font-weight:700">Sarah Ng</div>
+        <div style="color:var(--muted);font-size:0.82rem">Creative Director</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2 class="section-title">Let's Work Together</h2>
+    <p class="section-sub">Ready to grow your business in the US, UK, Australia, or Canada? Let's start with a conversation.</p>
+    <button class="btn-white" onclick="showPage('contact')">Get a Free Consultation</button>
+  </section>
+
+   <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================== PRICING ============================== -->
+<div id="page-pricing" class="page">
+  <section style="padding:120px 5vw 60px;text-align:center">
+    <div class="section-label">Transparent Pricing</div>
+    <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,3.8rem);font-weight:900;margin-bottom:1rem">Simple, Honest Pricing<br>for Every Business</h1>
+    <p style="color:var(--muted);font-size:1.05rem;max-width:520px;margin:0 auto">No hidden fees. No lock-in contracts. Pricing designed for businesses in the US, UK, Australia, and Canada.</p>
+  </section>
+
+  <section style="padding:1rem 5vw 5rem">
+    <div class="section-label" style="text-align:center;margin-bottom:0.5rem">Monthly Retainer Plans</div>
+    <h2 class="section-title" style="text-align:center;margin-bottom:3rem">Choose Your Growth Plan</h2>
+    <div class="packages-grid">
+      <div class="package-card">
+        <div class="pkg-name">Starter</div>
+        <div style="color:var(--muted);font-size:0.85rem">For small businesses & startups</div>
+        <div class="pkg-price">$1,500</div>
+        <div class="pkg-period">per month (USD)</div>
+        <hr class="pkg-divider">
+        <ul class="pkg-features">
+          <li><span class="check">✓</span> 5-page website design</li>
+          <li><span class="check">✓</span> Basic on-page SEO</li>
+          <li><span class="check">✓</span> Google My Business setup</li>
+          <li><span class="check">✓</span> Monthly report</li>
+          <li><span class="check">✓</span> Email support</li>
+        </ul>
+        <button class="btn-outline" style="width:100%;margin-top:1.5rem;border-radius:10px" onclick="showPage('contact')">Get Started</button>
+      </div>
+      <div class="package-card featured">
+        <div class="featured-badge">Most Popular</div>
+        <div class="pkg-name" style="color:white">Growth</div>
+        <div style="color:rgba(255,255,255,0.5);font-size:0.85rem">For scaling businesses</div>
+        <div class="pkg-price" style="color:var(--accent)">$3,500</div>
+        <div class="pkg-period">per month (USD)</div>
+        <hr class="pkg-divider">
+        <ul class="pkg-features">
+          <li><span class="check">✓</span> Full website (up to 20 pages)</li>
+          <li><span class="check">✓</span> Advanced SEO & content</li>
+          <li><span class="check">✓</span> Google & Meta Ads management</li>
+          <li><span class="check">✓</span> Social media (2 platforms)</li>
+          <li><span class="check">✓</span> Monthly strategy call</li>
+          <li><span class="check">✓</span> A/B testing & CRO</li>
+          <li><span class="check">✓</span> Priority support</li>
+        </ul>
+        <button class="btn-primary" style="width:100%;margin-top:1.5rem;border-radius:10px" onclick="showPage('contact')">Get Started</button>
+      </div>
+      <div class="package-card">
+        <div class="pkg-name">Enterprise</div>
+        <div style="color:var(--muted);font-size:0.85rem">For large or multi-market brands</div>
+        <div class="pkg-price">Custom</div>
+        <div class="pkg-period">tailored to your needs</div>
+        <hr class="pkg-divider">
+        <ul class="pkg-features">
+          <li><span class="check">✓</span> Full custom web development</li>
+          <li><span class="check">✓</span> Multi-market SEO strategy</li>
+          <li><span class="check">✓</span> Full PPC management</li>
+          <li><span class="check">✓</span> Dedicated account manager</li>
+          <li><span class="check">✓</span> Weekly reporting & calls</li>
+          <li><span class="check">✓</span> eCommerce & integrations</li>
+          <li><span class="check">✓</span> 24/7 priority support</li>
+        </ul>
+        <button class="btn-outline" style="width:100%;margin-top:1.5rem;border-radius:10px" onclick="showPage('contact')">Contact Sales</button>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--muted);font-size:0.85rem;margin-top:1.5rem">All prices in USD. GBP / AUD / CAD equivalents available on request. No setup fees.</p>
+  </section>
+
+  <section style="background:var(--cream);padding:4rem 5vw">
+    <div style="text-align:center;margin-bottom:3rem">
+      <div class="section-label">One-Off Projects</div>
+      <h2 class="section-title">Project-Based Pricing</h2>
+      <p class="section-sub" style="margin:0 auto">Need a specific deliverable without a monthly retainer?</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.8rem">
+        <div style="font-size:2rem;margin-bottom:0.8rem">🎨</div>
+        <h4 style="font-weight:700;margin-bottom:0.5rem">Website Design & Build</h4>
+        <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:900;color:var(--accent2)">From $2,500</div>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:0.5rem">5–15 page brochure site or landing page</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.8rem">
+        <div style="font-size:2rem;margin-bottom:0.8rem">🛒</div>
+        <h4 style="font-weight:700;margin-bottom:0.5rem">eCommerce Store</h4>
+        <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:900;color:var(--accent2)">From $4,500</div>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:0.5rem">Shopify or WooCommerce setup & launch</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.8rem">
+        <div style="font-size:2rem;margin-bottom:0.8rem">✨</div>
+        <h4 style="font-weight:700;margin-bottom:0.5rem">Brand Identity</h4>
+        <div style="font-family:var(--font-display);font-size:1.8rem;font-weight:900;color:var(--accent2)">From $1,800</div>
+        <p style="color:var(--muted);font-size:0.85rem;margin-top:0.5rem">Logo, colour palette, typography & brand guide</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2 class="section-title">Get a Custom Quote</h2>
+    <p class="section-sub">Every business is different. Tell us about yours and we'll build a plan that fits your budget and goals.</p>
+    <button class="btn-white" onclick="showPage('contact')">Request a Quote</button>
+  </section>
+ <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================== CONTACT ============================== -->
+<div id="page-contact" class="page">
+  <section style="padding:120px 5vw 80px">
+    <div class="section-label">Get in Touch</div>
+    <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,3.8rem);font-weight:900;line-height:1.1;margin-bottom:0.5rem">Let's Start Your<br><em style="color:var(--accent2)">Digital Journey</em></h1>
+    <p style="color:var(--muted);margin-bottom:3rem;font-size:1.05rem">We respond within 24 hours. Free consultation, no obligations.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-detail">
+          <div class="icon">✉</div>
+          <div><strong>contact@zulqarnainabbass.com</strong><br><span style="color:var(--muted);font-size:0.82rem">We reply within 24 hours</span></div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">📞</div>
+          <div><strong>+1 (619) 714-7772</strong><br><span style="color:var(--muted);font-size:0.82rem">Mon–Fri, 9am–6pm EST</span></div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">🌍</div>
+          <div><strong>Global Remote Team</strong><br><span style="color:var(--muted);font-size:0.82rem">USA · UK · Australia · Canada</span></div>
+        </div>
+
+        <div style="margin-top:2.5rem;padding:1.5rem;background:var(--dark-section);border-radius:16px;color:white">
+          <div style="font-weight:700;margin-bottom:0.5rem">⚡ What Happens Next?</div>
+          <ul style="list-style:none;color:rgba(255,255,255,0.6);font-size:0.88rem;line-height:2">
+            <li>1. We review your enquiry</li>
+            <li>2. A senior strategist contacts you</li>
+            <li>3. Free 30-min discovery call</li>
+            <li>4. Custom proposal within 48h</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact-form" id="contactForm">
+        <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:900;margin-bottom:1.5rem">Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label for="firstName">First Name</label><input id="firstName" type="text" placeholder="John"></div>
+          <div class="form-group"><label for="lastName">Last Name</label><input id="lastName" type="text" placeholder="Smith"></div>
+        </div>
+        <div class="form-group"><label for="email">Email Address</label><input id="email" type="email" placeholder="john@company.com"></div>
+        <div class="form-group"><label for="company">Company / Website</label><input id="company" type="text" placeholder="mycompany.com"></div>
+        <div class="form-group">
+          <label for="market">Your Market</label>
+          <select id="market">
+            <option>🇺🇸 United States</option>
+            <option>🇬🇧 United Kingdom</option>
+            <option>🇦🇺 Australia</option>
+            <option>🇨🇦 Canada</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service">
+            <option>Web Design & Development</option>
+            <option>SEO & Content Marketing</option>
+            <option>Paid Advertising (PPC)</option>
+            <option>eCommerce Solutions</option>
+            <option>Branding & Identity</option>
+            <option>Social & Email Marketing</option>
+            <option>Full Agency Retainer</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="budget">Monthly Budget</label>
+          <select id="budget">
+            <option>Under $1,000</option>
+            <option>$1,000 – $2,500</option>
+            <option>$2,500 – $5,000</option>
+            <option>$5,000 – $10,000</option>
+            <option>$10,000+</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="projectDetails">Tell us about your project</label><textarea id="projectDetails" placeholder="What are your goals? What have you tried before? Any timeline or specific requirements?"></textarea></div>
+        <div id="contactFeedback" class="contact-feedback" aria-live="polite"></div>
+        <button class="btn-primary" style="width:100%;border-radius:10px;padding:1rem" onclick="submitForm()">Send Message →</button>
+        <p class="form-note">🔒 Your information is secure and never shared. By submitting you agree to our Privacy Policy.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ZA<span>Agency</span></div>
+        <p>A full-service digital agency specialising in web design, SEO, and performance marketing for businesses in the USA, UK, Australia, and Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showService('web-design')">Web Design & Dev</a></li>
+          <li><a onclick="showService('seo')">SEO & Content</a></li>
+          <li><a onclick="showService('ppc')">Paid Advertising</a></li>
+          <li><a onclick="showService('ecommerce')">eCommerce</a></li>
+          <li><a onclick="showService('branding')">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('pricing')">Pricing</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a>Case Studies</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Markets</h4>
+        <ul>
+          <li><a>🇺🇸 United States</a></li>
+          <li><a>🇬🇧 United Kingdom</a></li>
+          <li><a>🇦🇺 Australia</a></li>
+          <li><a>🇨🇦 Canada</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ZA Digital Agency. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+const SERVICES = {
+  'web-design': {
+    label: 'Web Design & Development',
+    title: 'Websites That Convert — Not Just Look Good',
+    desc: 'We design and build fast, beautiful, conversion-optimised websites for businesses across the US, UK, Australia, and Canada.',
+    featTitle: 'Everything You Need to Launch & Grow',
+    features: [
+      { icon: '🎯', title: 'Conversion-First Design', desc: 'Every page is built around your goals — lead generation, sales, or brand awareness.' },
+      { icon: '⚡', title: 'Lightning Performance', desc: 'Core Web Vitals optimised. 95+ PageSpeed scores as standard.' },
+      { icon: '📱', title: 'Mobile-First Development', desc: 'Responsive across all devices — built mobile-first from the ground up.' },
+      { icon: '🔍', title: 'Technical SEO Built-In', desc: 'Schema markup, proper heading structure, and semantic HTML from day one.' },
+      { icon: '🛠️', title: 'CMS Integration', desc: 'WordPress, Webflow, or custom CMS so you own and manage your content.' },
+      { icon: '🔗', title: 'API & Tool Integrations', desc: 'CRMs, email platforms, analytics, and third-party tools seamlessly connected.' },
+    ],
+    whyTitle: 'Your website is your best salesperson — it should work 24/7.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">Most agency websites look nice but don\'t convert. We engineer every element — from headline to CTA — around one goal: turning visitors into customers.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">With market-specific knowledge of US, UK, Australian, and Canadian buyer behaviour, we build sites that feel native to your audience.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Average Client Result</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">+214% more leads</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">within 90 days of launch</div>'
+  },
+  'seo': {
+    label: 'SEO & Content Marketing',
+    title: 'Rank Higher, Get Found, Grow Revenue',
+    desc: 'Data-driven SEO strategies localised for the US, UK, Australian, and Canadian markets — built to generate long-term organic growth.',
+    featTitle: 'A Full SEO Programme That Actually Works',
+    features: [
+      { icon: '🔑', title: 'Keyword Research & Strategy', desc: 'Market-specific keyword research targeting buyers, not just browsers.' },
+      { icon: '📝', title: 'Content Creation', desc: 'SEO-optimised blogs, landing pages, and pillar content written by experts.' },
+      { icon: '🔗', title: 'Link Building', desc: 'White-hat backlink acquisition from high-authority sites in your niche.' },
+      { icon: '⚙️', title: 'Technical SEO', desc: 'Site audits, crawl fixes, Core Web Vitals, and schema implementation.' },
+      { icon: '🌐', title: 'Local SEO', desc: 'Google Business Profile, local citations, and map-pack domination.' },
+      { icon: '📊', title: 'Monthly Reporting', desc: 'Clear, jargon-free reports showing rankings, traffic, and revenue impact.' },
+    ],
+    whyTitle: 'SEO that speaks the language of your market.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">Ranking in the US is different from ranking in Australia. Different search intent, different competitors, different algorithm signals. We build market-specific SEO strategies for each.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">Our content team writes in the voice of your audience — whether that\'s American English, British English, or Australian slang.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Average Client Result</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">3× organic traffic</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">in the first 6 months</div>'
+  },
+  'ppc': {
+    label: 'Paid Advertising (PPC)',
+    title: 'Ads That Pay For Themselves — And Then Some',
+    desc: 'Precision-targeted Google, Meta, and LinkedIn campaigns optimised for the US, UK, Australian, and Canadian markets.',
+    featTitle: 'Paid Channels That Drive Real ROI',
+    features: [
+      { icon: '🎯', title: 'Google Search Ads', desc: 'Intent-based campaigns targeting buyers at the exact moment they\'re ready to purchase.' },
+      { icon: '📘', title: 'Meta (Facebook & Instagram)', desc: 'Interest and lookalike audience campaigns for awareness, leads, and conversions.' },
+      { icon: '💼', title: 'LinkedIn Advertising', desc: 'B2B targeting by job title, company, and seniority across Tier-1 markets.' },
+      { icon: '🛒', title: 'Google Shopping', desc: 'Product listing ads for eCommerce brands across multiple markets.' },
+      { icon: '🔄', title: 'Remarketing Campaigns', desc: 'Re-engage website visitors and past customers to drive repeat conversions.' },
+      { icon: '📊', title: 'Attribution & Reporting', desc: 'Full-funnel tracking so you know exactly which campaigns drive revenue.' },
+    ],
+    whyTitle: 'Every dollar tracked. Every campaign optimised.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">We don\'t just set and forget. Our PPC team reviews campaigns weekly, tests new creative and copy monthly, and optimises bids daily — so your budget always performs at its peak.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">With deep knowledge of ad costs and buyer CPCs across the US, UK, Australia, and Canada, we get you more for less.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Average Client Result</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">52% lower cost per lead</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">within the first quarter</div>'
+  },
+  'ecommerce': {
+    label: 'eCommerce Solutions',
+    title: 'Online Stores Built to Sell Globally',
+    desc: 'Shopify, WooCommerce, and custom eCommerce platforms designed to convert visitors into buyers across the US, UK, Australia, and Canada.',
+    featTitle: 'An eCommerce Store That Works as Hard as You Do',
+    features: [
+      { icon: '🛍️', title: 'Shopify Development', desc: 'Custom Shopify themes and apps built for fast load times and high conversion rates.' },
+      { icon: '🔌', title: 'WooCommerce Builds', desc: 'Fully custom WordPress WooCommerce stores with all the flexibility you need.' },
+      { icon: '💳', title: 'Payment Gateways', desc: 'Stripe, PayPal, Klarna, Afterpay and more — configured for each market.' },
+      { icon: '🚚', title: 'Multi-Currency & Shipping', desc: 'Multi-currency storefronts with localised shipping rules for each country.' },
+      { icon: '📈', title: 'CRO & A/B Testing', desc: 'Optimise product pages, checkout flows, and pricing to maximise revenue.' },
+      { icon: '🤖', title: 'Automation & Email Flows', desc: 'Abandoned cart, post-purchase, and win-back flows to drive repeat revenue.' },
+    ],
+    whyTitle: 'An eCommerce store is only as good as its checkout rate.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">We obsess over the conversion funnel — from homepage hero to order confirmation. Our stores average a 3.8% conversion rate, well above the industry standard of 1.5%.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">We also localise the experience for each market — currency, language, trust signals, and payment methods that buyers in the US, UK, Australia, and Canada expect.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Average Client Result</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">$200K in 90 days</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">for new store launches</div>'
+  },
+  'branding': {
+    label: 'Branding & Identity',
+    title: 'Build a Brand That Commands Attention',
+    desc: 'Distinctive brand identities designed to stand out in competitive Tier-1 markets — from logo to brand guidelines.',
+    featTitle: 'A Complete Brand Identity System',
+    features: [
+      { icon: '🖊️', title: 'Logo Design', desc: 'Unique, memorable logos with full usage guidelines and file formats.' },
+      { icon: '🎨', title: 'Visual Identity System', desc: 'Colour palette, typography, iconography, and design language.' },
+      { icon: '📋', title: 'Brand Guidelines', desc: 'A comprehensive brand book your whole team and partners can follow.' },
+      { icon: '💬', title: 'Brand Voice & Messaging', desc: 'Tone of voice, key messages, and taglines tailored to your market.' },
+      { icon: '📄', title: 'Stationery & Collateral', desc: 'Business cards, letterheads, and presentation templates.' },
+      { icon: '🌐', title: 'Digital Brand Assets', desc: 'Social media profiles, email signatures, and web style guides.' },
+    ],
+    whyTitle: 'Your brand is what people say when you\'re not in the room.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">In a Tier-1 market, buyers are bombarded with choices. A premium brand identity is the difference between being chosen and being scrolled past.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">We design brands that resonate culturally with audiences in the US, UK, Australia, and Canada — taking into account market expectations, aesthetics, and competitive context.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Delivered</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">In 2–4 weeks</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">Full brand identity package</div>'
+  },
+  'social': {
+    label: 'Social Media & Email Marketing',
+    title: 'Turn Followers Into Loyal Customers',
+    desc: 'Strategic social media management and email marketing campaigns that build audiences and drive revenue across Tier-1 markets.',
+    featTitle: 'Social & Email That Actually Converts',
+    features: [
+      { icon: '📸', title: 'Content Creation', desc: 'Professional graphics, copywriting, and short-form video for social platforms.' },
+      { icon: '📅', title: 'Content Scheduling', desc: 'Consistent posting schedules across Instagram, LinkedIn, Facebook, and X.' },
+      { icon: '💬', title: 'Community Management', desc: 'Engage with your audience, respond to comments, and build a community.' },
+      { icon: '📧', title: 'Email Campaign Design', desc: 'Beautiful, high-converting email templates for campaigns and newsletters.' },
+      { icon: '🤖', title: 'Email Automation', desc: 'Welcome sequences, nurture flows, and behavioural triggers that sell on autopilot.' },
+      { icon: '📊', title: 'Analytics & Reporting', desc: 'Clear monthly reports showing follower growth, engagement, and email revenue.' },
+    ],
+    whyTitle: 'Consistent presence beats viral moments every time.',
+    whyContent: '<p style="color:var(--muted);margin-bottom:1rem;font-size:0.92rem;line-height:1.7">Building a real audience on social media takes consistent, market-relevant content. We create content that resonates with US, UK, Australian, and Canadian audiences — not generic templates.</p><p style="color:var(--muted);font-size:0.92rem;line-height:1.7">And email remains the highest ROI channel in digital marketing. Our automations typically generate $38 for every $1 spent.</p>',
+    resultBox: '<div style="font-size:0.78rem;color:rgba(255,255,255,0.45);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem">Average Email ROI</div><div style="font-family:Georgia,serif;font-size:1.8rem;font-weight:900;color:#c8f04d">$38 per $1 spent</div><div style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:0.3rem">industry-leading email marketing</div>'
+  }
+};
+
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const el = document.getElementById('page-' + page);
+  if (el) { el.classList.add('active'); window.scrollTo(0, 0); }
+}
+
+function showService(id) {
+  const svc = SERVICES[id];
+  if (!svc) return;
+  document.getElementById('svcLabel').textContent = svc.label;
+  document.getElementById('svcTitle').textContent = svc.title;
+  document.getElementById('svcDesc').textContent = svc.desc;
+  document.getElementById('svcFeatTitle').textContent = svc.featTitle;
+  document.getElementById('svcWhyTitle').textContent = svc.whyTitle;
+  document.getElementById('svcWhyContent').innerHTML = svc.whyContent;
+  document.getElementById('svcResultBox').innerHTML = svc.resultBox;
+
+  const grid = document.getElementById('svcFeatures');
+  grid.innerHTML = svc.features.map(f => `
+    <div class="feature-item">
+      <div class="feature-icon">${f.icon}</div>
+      <div>
+        <h4>${f.title}</h4>
+        <p>${f.desc}</p>
+      </div>
+    </div>`).join('');
+
+  showPage('service-detail');
+}
+
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+function submitForm() {
+  const firstName = document.getElementById('firstName').value.trim();
+  const lastName = document.getElementById('lastName').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const company = document.getElementById('company').value.trim();
+  const market = document.getElementById('market').value;
+  const service = document.getElementById('service').value;
+  const budget = document.getElementById('budget').value;
+  const projectDetails = document.getElementById('projectDetails').value.trim();
+
+  if (!firstName || !email || !projectDetails) {
+    showContactMessage('Please complete your name, email, and project details before sending.', 'error');
+    return;
+  }
+
+  const subject = `New enquiry from ${firstName} ${lastName}`;
+  const body = `Name: ${firstName} ${lastName}\nEmail: ${email}\nCompany/Website: ${company || 'N/A'}\nMarket: ${market}\nService: ${service}\nBudget: ${budget}\n\nProject details:\n${projectDetails}`;
+
+  const mailtoLink = `mailto:contact@zulqarnainabbass.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const whatsappPhone = '16197147772';
+  const whatsappLink = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(subject + '\n\n' + body)}`;
+
+  showContactMessage('Opening WhatsApp and email client, then returning you to the contact page...', 'success');
+
+  window.open(whatsappLink, '_blank');
+  const emailAnchor = document.createElement('a');
+  emailAnchor.href = mailtoLink;
+  emailAnchor.target = '_self';
+  emailAnchor.click();
+
+  setTimeout(() => {
+    window.location.hash = 'contact';
+  }, 1200);
+}
+
+function showContactMessage(message, type) {
+  const feedback = document.getElementById('contactFeedback');
+  if (!feedback) return;
+  feedback.textContent = message;
+  feedback.className = `contact-feedback ${type}`;
+}
+
+// Animate bars on intersection
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.bar-fill').forEach(b => {
+        b.style.animationPlayState = 'running';
+      });
+    }
+  });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.hero-card').forEach(c => observer.observe(c));
+</script>
+</body>
+</html>
